@@ -1,0 +1,4 @@
+device_category,step1_view_item,step2_add_to_cart,step3_begin_checkout,step4_purchase,view_to_cart_pct,cart_to_checkout_pct,checkout_to_purchase_pct,overall_conv_pct
+desktop,35717,7264,2715,1499,20.34,37.38,55.21,4.2
+mobile,24140,4998,1910,1079,20.7,38.22,56.49,4.47
+tablet,1395,274,104,59,19.64,37.96,56.73,4.23
