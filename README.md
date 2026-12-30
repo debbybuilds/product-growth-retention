@@ -2,7 +2,7 @@
 
 End-to-end product analytics case study analyzing user acquisition cohorts, strict chronological conversion funnels by device, and repeat purchase behavior using Google BigQuery SQL, Python validation/visualization, and an interactive 3-tab Tableau Public dashboard.
 
-- **Tableau Public Dashboard:** [Product Growth & Retention - GA4 E-Commerce](https://public.tableau.com/app/profile/deborah.ologundudu2984/viz/ProductGrowthRetention-GA4E-Commerce/Cohorts)
+- **Tableau Public Dashboard:** [Product Growth & Retention - GA4 E-Commerce](https://public.tableau.com/app/profile/deborah.ologundudu2984/viz/ProductGrowthRetention-GA4E-Commerce/GrowthOverview)
 - **Decision Memo:** [docs/decision_memo.md](docs/decision_memo.md)
 
 ## Headline Metrics (`2020-11-01` to `2021-01-31`)
